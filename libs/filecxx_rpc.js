@@ -10,6 +10,7 @@
  * query task status: http_task_query
  *
 */
+
 var filecxx_rpc =
 {
     version: 1.0,
@@ -184,7 +185,7 @@ var filecxx_rpc =
             clearTimeout(id);
             return response.text();
         }).then(data =>{
-            callback(data);
+            callback(JSON.parse(data));
         }).catch(function(e){
             clearTimeout(id);
             callback && callback({error:121,error_text:e.message || e.name || "error"});
@@ -230,7 +231,7 @@ var filecxx_rpc =
         if(typeof(id) !== "number"){
             return callback && callback({error:133,error_text:"invalid arguments"});
         }
-        let values = {"@":"task_status","type":task_type,"extended":true};
+        let values = {"@":"task_status","id":id,"type":task_type,"extended":true};
 
         this.http_fetch(JSON.stringify(values),callback);
     },

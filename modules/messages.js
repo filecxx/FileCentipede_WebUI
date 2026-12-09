@@ -435,7 +435,7 @@ filecxx_wui.messages =
     },
     running_state:function(msg)
     {
-        if(msg.engines !== true){
+        if(msg.engines_state !== true){
             return;
         }
         filecxx_wui.tasks.clear();

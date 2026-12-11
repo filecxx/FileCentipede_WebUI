@@ -481,7 +481,7 @@ Std.main.hold(function(holder,handler)
 Std.main(function()
 {
     filecxx_wui.url_http  = "http://webui_http.filecxx.com";
-    filecxx_wui.url_https = "https://webui_https.filecxx.com";
+    filecxx_wui.url_https = "https://webui.filecxx.com";
     filecxx_wui.init_iconset();
     filecxx_wui.init_wizard_options();
     filecxx_wui.groups   = Std.ui("filecxx_groups",{});

@@ -246,6 +246,7 @@ filecxx_wui.lang =
         "vi_VN":"Tiếng Việt",
         "zh_CN":"简体中文",
         "zh_TW":"繁體中文",
+        "sv_SE":"svenska"
     },
     alias:{
         mirrors_mode:"mode",
